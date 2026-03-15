@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    padding: 0;
+    padding-top: 5rem;
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+main {
+    width: 53.875rem;
+}
+
+#status-message {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    min-height: 1.2rem;
+    line-height: 1.4;
+}
+
+.main-gerador {
+    width: 100%;
+    border: 1px solid rgb(229, 231, 235);
+    border-top: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 0 0 .8rem .8rem;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+.title-main_gerador {
+    width: 94.4%;
+    background-image: linear-gradient(to right, rgba(60, 131, 246, 0.05), rgba(55, 205, 190, 0.05));
+    border-radius: .8rem .8rem 0 0;
+    border: 1px solid rgb(229, 231, 235);
+    padding: 1.5rem;
+}
+
+.title-gerador {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 0 0;
+}
+
+.subtitle-gerador {
+    font-size: 14px;
+    color: rgb(107, 114, 128);
+    margin: 4px 0 0 0;
+
+}
+
+.container-feature {
+    width: 95%;
+    padding: 1.5rem;
+}
+
+.feature {
+    height: 12.5rem;
+    border: 2px dashed #e0e0e0;
+    border: 2px dashed #dadce0;
+    border-radius: .5rem;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.feature:hover {
+    border-color: #9DC1FA;
+}
+
+.feature-input {
+    opacity: 0;
+    width: 0.1px;
+    height: 0.1px;
+    position: absolute;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.feature-icon {
+    background-color: #EBF2FE;
+    width: 3.5rem;
+    height: 3.5rem;
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.bi-filetype-doc,
+.feature-label_template_doc {
+    color: #3C83F6;
+}
+
+.bi-filetype-csv,
+.feature-label_fonte_dados {
+    color: #37CDBE;
+}
+
+.feature-label_template_doc,
+.feature-label_fonte_dados {
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.button-generate_contract {
+    width: 93%;
+    border-radius: 10px;
+    background-color: #4F8FF6;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    cursor: pointer;
+}
+
+.button-generate_contract p {
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+}

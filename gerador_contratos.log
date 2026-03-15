@@ -1,0 +1,121 @@
+2025-11-05 11:54:06,776 | INFO     | Pasta de upload criada/verificada: uploads
+2025-11-05 11:54:06,776 | INFO     | Pasta de saída criada/verificada: outputs
+2025-11-05 11:54:06,776 | INFO     | CORS configurado para localhost e arquivo local (null)
+2025-11-05 11:54:06,849 | INFO     | Will watch for changes in these directories: ['/home/iago-souza/Documentos/projetosPessoais/contrato']
+2025-11-05 11:54:06,851 | INFO     | Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2025-11-05 11:54:06,853 | INFO     | Started reloader process [15363] using WatchFiles
+2025-11-05 11:54:08,086 | INFO     | Pasta de upload criada/verificada: uploads
+2025-11-05 11:54:08,087 | INFO     | Pasta de saída criada/verificada: outputs
+2025-11-05 11:54:08,087 | INFO     | CORS configurado para localhost e arquivo local (null)
+2025-11-05 11:54:08,090 | INFO     | Started server process [15380]
+2025-11-05 11:54:08,091 | INFO     | Waiting for application startup.
+2025-11-05 11:54:08,092 | INFO     | Application startup complete.
+2025-11-05 11:54:08,148 | INFO     | 1 change detected
+2025-11-05 11:54:08,500 | INFO     | 1 change detected
+2025-11-05 11:54:08,851 | INFO     | 1 change detected
+2025-11-05 11:54:09,202 | INFO     | 1 change detected
+2025-11-05 11:54:09,553 | INFO     | 1 change detected
+2025-11-05 11:54:09,904 | INFO     | 1 change detected
+2025-11-05 11:54:10,255 | INFO     | 1 change detected
+2025-11-05 11:54:10,605 | INFO     | 1 change detected
+2025-11-05 11:54:10,732 | INFO     | [0da83615] Nova requisição recebida
+2025-11-05 11:54:10,733 | INFO     | [0da83615] Template salvo: uploads/template_339380708fe547fda502c092b0b6522a.docx (20502 bytes)
+2025-11-05 11:54:10,733 | INFO     | [0da83615] Planilha salva: uploads/dados_09c8b8ba2c434190a75f1c11971a94c5.csv (280 bytes)
+2025-11-05 11:54:10,733 | INFO     | Iniciando geração em massa. Template: uploads/template_339380708fe547fda502c092b0b6522a.docx | Dados: uploads/dados_09c8b8ba2c434190a75f1c11971a94c5.csv
+2025-11-05 11:54:10,737 | INFO     | CSV lido com 2 linhas
+2025-11-05 11:54:10,737 | INFO     | Processando linha 1/2 → contrato_joao.docx
+2025-11-05 11:54:10,737 | INFO     | Editando .docx: outputs/contrato_joao.docx.docx
+2025-11-05 11:54:10,779 | INFO     | .docx salvo com sucesso: outputs/contrato_joao.docx.docx
+2025-11-05 11:54:10,779 | INFO     | Convertendo .docx → .pdf: outputs/contrato_joao.docx.docx → outputs/contrato_joao.docx.pdf
+2025-11-05 11:54:10,956 | INFO     | 4 changes detected
+2025-11-05 11:54:11,307 | INFO     | 1 change detected
+2025-11-05 11:54:11,658 | INFO     | 1 change detected
+2025-11-05 11:54:11,953 | INFO     | PDF movido com sucesso: outputs/contrato_joao.docx.pdf → outputs/contrato_joao.docx.pdf
+2025-11-05 11:54:11,953 | INFO     | Contrato gerado: contrato_joao.docx (.docx + .pdf)
+2025-11-05 11:54:11,953 | INFO     | Processando linha 2/2 → contrato_maria.docx
+2025-11-05 11:54:11,953 | INFO     | Editando .docx: outputs/contrato_maria.docx.docx
+2025-11-05 11:54:11,991 | INFO     | .docx salvo com sucesso: outputs/contrato_maria.docx.docx
+2025-11-05 11:54:11,991 | INFO     | Convertendo .docx → .pdf: outputs/contrato_maria.docx.docx → outputs/contrato_maria.docx.pdf
+2025-11-05 11:54:12,059 | INFO     | 7 changes detected
+2025-11-05 11:54:12,410 | INFO     | 1 change detected
+2025-11-05 11:54:12,762 | INFO     | 1 change detected
+2025-11-05 11:54:13,113 | INFO     | 6 changes detected
+2025-11-05 11:54:13,159 | INFO     | PDF movido com sucesso: outputs/contrato_maria.docx.pdf → outputs/contrato_maria.docx.pdf
+2025-11-05 11:54:13,159 | INFO     | Contrato gerado: contrato_maria.docx (.docx + .pdf)
+2025-11-05 11:54:13,159 | INFO     | Total de 4 arquivos gerados com sucesso
+2025-11-05 11:54:13,160 | INFO     | [0da83615] Criando ZIP: outputs/contratos_12af2a5641cd4702a04dea4504687a95.zip
+2025-11-05 11:54:13,464 | INFO     | 2 changes detected
+2025-11-05 11:54:13,814 | INFO     | 2 changes detected
+2025-11-05 11:54:14,165 | INFO     | 2 changes detected
+2025-11-05 11:54:14,516 | INFO     | 2 changes detected
+2025-11-05 11:54:14,867 | INFO     | 2 changes detected
+2025-11-05 11:54:15,218 | INFO     | 2 changes detected
+2025-11-05 11:54:15,568 | INFO     | 2 changes detected
+2025-11-05 11:54:15,919 | INFO     | 2 changes detected
+2025-11-05 11:54:16,270 | INFO     | 2 changes detected
+2025-11-05 11:54:16,621 | INFO     | 2 changes detected
+2025-11-05 11:54:16,971 | INFO     | 2 changes detected
+2025-11-05 11:54:17,322 | INFO     | 2 changes detected
+2025-11-05 11:54:17,673 | INFO     | 2 changes detected
+2025-11-05 11:54:18,024 | INFO     | 2 changes detected
+2025-11-05 11:54:18,375 | INFO     | 2 changes detected
+2025-11-05 11:54:18,725 | INFO     | 2 changes detected
+2025-11-05 11:54:19,076 | INFO     | 2 changes detected
+2025-11-05 11:54:19,427 | INFO     | 2 changes detected
+2025-11-05 11:54:19,778 | INFO     | 2 changes detected
+2025-11-05 11:54:20,128 | INFO     | 2 changes detected
+2025-11-05 11:54:20,479 | INFO     | 2 changes detected
+2025-11-05 11:54:20,830 | INFO     | 2 changes detected
+2025-11-05 11:54:21,180 | INFO     | 2 changes detected
+2025-11-05 11:54:21,531 | INFO     | 2 changes detected
+2025-11-05 11:54:21,882 | INFO     | 2 changes detected
+2025-11-05 11:54:22,232 | INFO     | 2 changes detected
+2025-11-05 11:54:22,583 | INFO     | 2 changes detected
+2025-11-05 11:54:22,934 | INFO     | 2 changes detected
+2025-11-05 11:54:23,284 | INFO     | 2 changes detected
+2025-11-05 11:54:23,635 | INFO     | 2 changes detected
+2025-11-05 11:54:23,986 | INFO     | 2 changes detected
+2025-11-05 11:54:24,336 | INFO     | 2 changes detected
+2025-11-05 11:54:24,687 | INFO     | 2 changes detected
+2025-11-05 11:54:25,038 | INFO     | 2 changes detected
+2025-11-05 11:54:25,388 | INFO     | 2 changes detected
+2025-11-05 11:54:25,739 | INFO     | 2 changes detected
+2025-11-05 11:54:26,089 | INFO     | 2 changes detected
+2025-11-05 11:54:26,440 | INFO     | 2 changes detected
+2025-11-05 11:54:26,791 | INFO     | 2 changes detected
+2025-11-05 11:54:27,141 | INFO     | 2 changes detected
+2025-11-05 11:54:27,492 | INFO     | 2 changes detected
+2025-11-05 11:54:27,843 | INFO     | 2 changes detected
+2025-11-05 11:54:28,193 | INFO     | 2 changes detected
+2025-11-05 11:54:28,544 | INFO     | 2 changes detected
+2025-11-05 11:54:28,895 | INFO     | 2 changes detected
+2025-11-05 11:54:29,245 | INFO     | 2 changes detected
+2025-11-05 11:54:29,596 | INFO     | 2 changes detected
+2025-11-05 11:54:29,947 | INFO     | 2 changes detected
+2025-11-05 11:54:30,297 | INFO     | 2 changes detected
+2025-11-05 11:54:30,648 | INFO     | 2 changes detected
+2025-11-05 11:54:30,999 | INFO     | 2 changes detected
+2025-11-05 11:54:31,349 | INFO     | 2 changes detected
+2025-11-05 11:54:31,700 | INFO     | 2 changes detected
+2025-11-05 11:55:56,579 | INFO     | Pasta de upload criada/verificada: uploads
+2025-11-05 11:55:56,579 | INFO     | Pasta de saída criada/verificada: outputs
+2025-11-05 11:55:56,580 | INFO     | CORS configurado para localhost e arquivo local (null)
+2025-11-05 11:56:01,285 | INFO     | [b13c6b14] Nova requisição recebida
+2025-11-05 11:56:01,285 | INFO     | [b13c6b14] Template salvo: uploads/template_bfcffb73da3e427da6409ea9560c8b76.docx (20502 bytes)
+2025-11-05 11:56:01,285 | INFO     | [b13c6b14] Planilha salva: uploads/dados_c42ec81e4e1a4bbcaa2f4c2a179f99bc.csv (280 bytes)
+2025-11-05 11:56:01,285 | INFO     | Iniciando geração em massa. Template: uploads/template_bfcffb73da3e427da6409ea9560c8b76.docx | Dados: uploads/dados_c42ec81e4e1a4bbcaa2f4c2a179f99bc.csv
+2025-11-05 11:56:01,288 | INFO     | CSV lido com 2 linhas
+2025-11-05 11:56:01,289 | INFO     | Processando linha 1/2 → contrato_joao.docx
+2025-11-05 11:56:01,289 | INFO     | Editando .docx: outputs/contrato_joao.docx.docx
+2025-11-05 11:56:01,326 | INFO     | .docx salvo com sucesso: outputs/contrato_joao.docx.docx
+2025-11-05 11:56:01,326 | INFO     | Convertendo .docx → .pdf: outputs/contrato_joao.docx.docx → outputs/contrato_joao.docx.pdf
+2025-11-05 11:56:02,506 | INFO     | PDF movido com sucesso: outputs/contrato_joao.docx.pdf → outputs/contrato_joao.docx.pdf
+2025-11-05 11:56:02,506 | INFO     | Contrato gerado: contrato_joao.docx (.docx + .pdf)
+2025-11-05 11:56:02,507 | INFO     | Processando linha 2/2 → contrato_maria.docx
+2025-11-05 11:56:02,507 | INFO     | Editando .docx: outputs/contrato_maria.docx.docx
+2025-11-05 11:56:02,543 | INFO     | .docx salvo com sucesso: outputs/contrato_maria.docx.docx
+2025-11-05 11:56:02,543 | INFO     | Convertendo .docx → .pdf: outputs/contrato_maria.docx.docx → outputs/contrato_maria.docx.pdf
+2025-11-05 11:56:03,783 | INFO     | PDF movido com sucesso: outputs/contrato_maria.docx.pdf → outputs/contrato_maria.docx.pdf
+2025-11-05 11:56:03,783 | INFO     | Contrato gerado: contrato_maria.docx (.docx + .pdf)
+2025-11-05 11:56:03,783 | INFO     | Total de 4 arquivos gerados com sucesso
+2025-11-05 11:56:03,784 | INFO     | [b13c6b14] Criando ZIP: outputs/contratos_a5e3178474e7412e865d9ad14547b989.zip
